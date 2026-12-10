@@ -620,10 +620,11 @@ textarea {
     }
 
     #navbar {
-        position: relative;
+        position: fixed;
         width: 100%;
         flex-direction: column;
         padding: 10px 5px;
+        background: transparent;
     }
 
     #navbar ul {
